@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deeny Books</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #f5f0eb;
+            color: #3a3a3a;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 3rem 1.5rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 600;
+            color: #2c5f4a;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            color: #7a8a82;
+        }
+
+        .file-list {
+            width: 100%;
+            max-width: 540px;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .file-card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+            transition: box-shadow 0.2s ease, transform 0.2s ease;
+        }
+
+        .file-card:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .file-info {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .file-name {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #2c5f4a;
+        }
+
+        .file-size {
+            font-size: 0.8rem;
+            color: #a0a0a0;
+        }
+
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background-color: #2c5f4a;
+            color: #fff;
+            text-decoration: none;
+            padding: 0.55rem 1.1rem;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: background-color 0.2s ease;
+            flex-shrink: 0;
+        }
+
+        .download-btn:hover {
+            background-color: #1e4435;
+        }
+
+        .download-btn svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+
+        footer {
+            margin-top: 3rem;
+            font-size: 0.8rem;
+            color: #b0b0b0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Deeny Books</h1>
+        <p class="subtitle">ملفات المصاحف للتحميل</p>
+    </header>
+
+    <div class="file-list">
+        <div class="file-card">
+            <div class="file-info">
+                <span class="file-name">Hafs</span>
+                <span class="file-size">121 MB</span>
+            </div>
+            <a href="hafs.zip" class="download-btn" download>
+                <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                Download
+            </a>
+        </div>
+
+        <div class="file-card">
+            <div class="file-info">
+                <span class="file-name">Hafs 521</span>
+                <span class="file-size">109 MB</span>
+            </div>
+            <a href="hafs-521.zip" class="download-btn" download>
+                <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                Download
+            </a>
+        </div>
+
+        <div class="file-card">
+            <div class="file-info">
+                <span class="file-name">Qalon</span>
+                <span class="file-size">121 MB</span>
+            </div>
+            <a href="qalon.zip" class="download-btn" download>
+                <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                Download
+            </a>
+        </div>
+
+        <div class="file-card">
+            <div class="file-info">
+                <span class="file-name">Warsh</span>
+                <span class="file-size">119 MB</span>
+            </div>
+            <a href="warsh.zip" class="download-btn" download>
+                <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                Download
+            </a>
+        </div>
+    </div>
+
+    <footer>books.deeny-app.com</footer>
+</body>
+</html>
